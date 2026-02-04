@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Page</title>
+    <link rel="icon" type="image/png" href="icon 3.png" />
+
+    <link rel="stylesheet" href="style3.css" />
+  </head>
+  <body>
+    <h1>Order Now</h1>
+    <h2>Place Your Order</h2>
+
+    <form action="" target="_blank">
+      <label for="name">Name:</label><br />
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your Name"
+        required
+      /><br /><br />
+
+      <label for="drink">Choose your drink:</label><br />
+      <select id="drink" name="drink" required>
+        <option value="coffee">Coffee</option>
+        <option value="latte">Latte</option>
+        <option value="matcha">Matcha</option>
+        <option value="ice-coffee">Ice Coffee</option>
+        <option value="ice-mocha-latte">Ice Mocha Latte</option>
+        <option value="ice-matcha">Ice Matcha</option></select
+      ><br /><br />
+
+      <label for="quantity">Quantity:</label><br />
+      <input
+        type="number"
+        id="quantity"
+        name="quantity"
+        min="1"
+        max="10"
+        required
+        placeholder=""
+      /><br /><br />
+
+      <label for="phone">Phone Number:</label><br />
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="+20123456789"
+      /><br /><br />
+
+      <input type="submit" value="Order Now" onclick="startOrder()" />
+    </form>
+    <form action="" id="feedback">
+      <label for="feedback">Please, Enter Your Feedback: </label>
+      <textarea
+        name="message"
+        rows="10"
+        cols="30"
+        required
+        type="textarea"
+        placeholder="Please, Enter Your Feedback To improve our service:"
+      >
+Please, Enter Your Feedback To improve our service:
+</textarea
+      >
+      <input
+        type="submit"
+        value="Submit your Feedback"
+        onclick="alert('Thanks For Your Feedback❤️!')"
+      />
+
+      <br /><br />
+    </form>
+    <div>
+      <hr />
+      <footer>
+        <p>
+          Thank you for visiting my Caffé Mood ☕!❤️<br />
+
+          &copy; 2026 My Caffé Mood ☕ | Created by Khloud Shahin🕊️
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
